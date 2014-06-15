@@ -1,6 +1,4 @@
-# RESTFiddle API Documentation
-
-### Workspace
+## Workspace
 
 A workspace is a collection of projects. Users can have private or shared workspaces.
 
@@ -23,22 +21,3 @@ A workspace is a collection of projects. Users can have private or shared worksp
 **Deleting an existing worksapce**
 
 `DELETE  http://localhost:8080/api/workspaces/{workspaceId}`
-
-***
-
-### Project
-
-TODO: Add description
-
-**Getting projects within a workspace**
-
-TODO : 
-
-### Folder
-
-TODO: Add description
-
-### Conversation
-
-TODO: Add description
-
