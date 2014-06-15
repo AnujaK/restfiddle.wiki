@@ -8,19 +8,37 @@ A workspace is a collection of projects. Users can have private or shared worksp
 
 `GET http://localhost:8080/api/workspaces`
 
-**Creating a workspace**
+**Creating a new workspace**
 
 `POST http://localhost:8080/api/workspaces`
 
 `{"name" : "New Workspace Name"}`
 
-**Updating a workspace**
+**Updating an existing workspace**
 
 `PUT http://localhost:8080/api/workspaces/{workspaceId}`
 
 `{ “id” : workspaceId, "name" : “Another Workspace"}`
 
-**Deleting a worksapce**
+**Deleting an existing worksapce**
 
 `DELETE  http://localhost:8080/api/workspaces/{workspaceId}`
+
+***
+
+### Project
+
+TODO: Add description
+
+**Getting projects within a workspace**
+
+TODO : 
+
+### Folder
+
+TODO: Add description
+
+### Conversation
+
+TODO: Add description
 
