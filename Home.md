@@ -5,8 +5,6 @@ RESTFiddle
 
 An Enterprise-grade API Management Tool for Teams. RESTFiddle helps you design, develop, test and release APIs.
 
-This project is under active development. Version 1.0 Coming Soon!
-
 Why RESTFiddle?
 ==========
 
