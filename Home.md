@@ -1,12 +1,10 @@
-RESTFiddle
-==========
+## RESTFiddle
 
 [![Build Status](https://travis-ci.org/ranjan-rk/restfiddle.svg?branch=master)](https://travis-ci.org/ranjan-rk/restfiddle)
 
 An Enterprise-grade API Management Tool for Teams. RESTFiddle helps you design, develop, test and release APIs.
 
-Why RESTFiddle?
-==========
+## Why RESTFiddle?
 
 We all usually work as a team- be it software development or testing. What consumes most of your time while working in a group? Collaboration. You need to share stuff with your colleague. It is a painful exercise with a lot of limitations and doesn't work seamlessly.
 
