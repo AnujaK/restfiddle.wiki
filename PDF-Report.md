@@ -1,0 +1,1 @@
+Click on **Export **in request builder section to get a PDF report of the requests run.
