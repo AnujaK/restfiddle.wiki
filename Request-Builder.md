@@ -1,0 +1,2 @@
+Now you can easily craft any request, no matter how complicated it is. Request builder is the rightmost section of RESTFiddle. Enter the fields required to run a particular request, select it type and opt to run it. The response gets populated in the bottom part of the request builder. Response is displayed in two tabs- body and header.
+<Screenshot>
