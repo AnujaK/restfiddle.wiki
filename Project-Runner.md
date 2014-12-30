@@ -1,0 +1,2 @@
+You can run a complete set of requests from a project. No hassles of running requests one by one! Select the project whose requests you want to run and then click on **More** button in request tree section of RESTFiddle. Choose **Run Project** option from the menu.
+<Screenshot>
