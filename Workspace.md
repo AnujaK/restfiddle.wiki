@@ -4,6 +4,20 @@ RESTFiddle aims to avoid cluttering of different APIs. It is recommended to work
 
 A workspace is a collection of projects. Users can have private or shared workspaces.
 
+### Create Workspace
+
+Click on the button in the header section, a list of menus appears below it. Select **New Workspace**. A modal panel with name and description field appears on the screen. Enter the fields and save changes to create a new workspace.
+
+<Screenshot>
+
+### Switch Workspace
+
+Selecting **Switch Workspace** option from top menu button lets to work on another workspace. A list of workspace appears on modal. Choose the one you want to work with. 
+
+<Screenshot>
+
+### Workspace APIs
+
 **Getting available workspaces**
 
 ```
