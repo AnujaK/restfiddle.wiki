@@ -1,4 +1,4 @@
-[Getting Started](https://github.com/ranjan-rk/restfiddle/wiki/Getting-Started)
+[Getting Started](https://github.com/ranjan-rk/restfiddle/wiki)
 
 [Workspace](https://github.com/ranjan-rk/restfiddle/wiki/Workspace)
 
