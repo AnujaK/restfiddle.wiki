@@ -2,6 +2,12 @@ A step further to keep your set of APIs clean and separate is to create differen
 
 A Project is a top level entity within a workspace where all the request/response are organized.
 
+### Create Project
+
+In the left navigation column, click on **+** symbol against Projects. You can see a modal with project name and description fields to create the new project.
+
+<ScreenShot>
+
 ### Project APIs
 
 **Getting projects within a workspace**
