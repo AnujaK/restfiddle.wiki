@@ -1,2 +1,0 @@
-Click on the button in the header section, a list of menus appears below it. Select **New Workspace**. A modal panel with name and description field appears on the screen. Enter the fields and save changes to create a new workspace.
-<Screenshot>
