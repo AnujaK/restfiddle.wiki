@@ -1,5 +1,3 @@
-## Workspace
-
 RESTFiddle aims to avoid cluttering of different APIs. It is recommended to work on different workspaces for unrelated APIs.
 
 A workspace is a collection of projects. Users can have private or shared workspaces.
