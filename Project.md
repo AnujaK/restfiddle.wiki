@@ -1,8 +1,8 @@
 A step further to keep your set of APIs clean and separate is to create different projects within the same workspace. You can opt to create different projects when APIs are part of different modules, i.e. related to each other but providing totally different functionalities.
 
-## Project
-
 A Project is a top level entity within a workspace where all the request/response are organized.
+
+### Project APIs
 
 **Getting projects within a workspace**
 
