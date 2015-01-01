@@ -4,15 +4,23 @@ A workspace is a collection of projects. Users can have private or shared worksp
 
 ### Create Workspace
 
-Click on the button in the header section, a list of menus appears below it. Select **New Workspace**. A modal panel with name and description field appears on the screen. Enter the fields and save changes to create a new workspace.
+Click on the button in the header section, a list of menus appears below it. Select **New Workspace**.
+![New Workspace Option](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/create_workspace_option.png)
 
-<Screenshot>
+A modal panel with name and description field appears on the screen. Enter the fields and save changes to create a new workspace. 
+
+![New Workspace](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/create_workspace_modal.png)
+
 
 ### Switch Workspace
 
-Selecting **Switch Workspace** option from top menu button lets to work on another workspace. A list of workspace appears on modal. Choose the one you want to work with. 
+Selecting **Switch Workspace** option from top menu button lets to work on another workspace.
 
-<Screenshot>
+![Switch Workspace Option](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/switch_workspace_option.png)
+
+A list of workspace appears on modal. Choose the one you want to work with. 
+
+![Switch Workspace Option](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/switch_workspace_modal.png)
 
 ### Workspace APIs
 
