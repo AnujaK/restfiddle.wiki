@@ -20,7 +20,7 @@
 
 [Request Header](https://github.com/ranjan-rk/restfiddle/wiki/Request-Header)
 
-[Authentication](https://github.com/ranjan-rk/restfiddle/wiki/6.-Authentication)
+[Authentication](https://github.com/ranjan-rk/restfiddle/wiki/Authentication)
 
 [User Profile](https://github.com/ranjan-rk/restfiddle/wiki/User-Profile)
 
