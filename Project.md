@@ -4,8 +4,13 @@ A Project is a top level entity within a workspace where all the request/respons
 
 ### Create Project
 
-In the left navigation column, click on **+** symbol against Projects. You can see a modal with project name and description fields to create the new project.
+In the left navigation column, click on **+** symbol against Projects. 
 
+![Create Project Option](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/create_project_option.png)
+
+You can see a modal with project name and description fields to create the new project.
+
+![Create Project](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/create_project_modal.png)
 <ScreenShot>
 
 ### Project APIs
