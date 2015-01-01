@@ -3,6 +3,14 @@
 
 [![Build Status](https://travis-ci.org/ranjan-rk/restfiddle.svg?branch=master)](https://travis-ci.org/ranjan-rk/restfiddle)
 
-RESTFiddle is API Management Platform for Teams. It helps you to design, develop, test and release APIs with ease. It allows multiple team-members to work on same set of APIs by adding them as collaborators. It means no need to export/import constructed requests from one machine to another.
+RESTFiddle is an Enterprise-grade API Management Platform for Teams. It helps you design, develop, test and release APIs. Some of the key features of this platform are:
 
-Its header contains the top menu, which includes workspace and profile related actions. Remaining user interface is divided into three columns- left navigation, request tree or activity log viewer and request builder.
+Request Builder - Make HTTP requests with ease.
+Request Tree - Organize requests in the form of a tree.
+Collaboration - Add as many collaborators as you want from your team and work together on a project.
+PDF Reports - Generate project status reports in PDF format.
+Integration - RESTFiddle platform exposes APIs for everything it has.
+History - Unlimited history/activity log.
+Scheduler - Run API projects on predefined time intervals.
+SendGrid - SendGrid integration to send notifications.
+Cloud Deployment - It can be deployed over any server and can also be used as a cloud based hosted web application.
