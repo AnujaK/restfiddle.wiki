@@ -7,10 +7,10 @@ RESTFiddle is an Enterprise-grade API Management Platform for Teams. It helps yo
 
 * Request Builder - Make HTTP requests with ease.
 * Request Tree - Organize requests in the form of a tree.
-Collaboration - Add as many collaborators as you want from your team and work together on a project.
-PDF Reports - Generate project status reports in PDF format.
-Integration - RESTFiddle platform exposes APIs for everything it has.
-History - Unlimited history/activity log.
-Scheduler - Run API projects on predefined time intervals.
-SendGrid - SendGrid integration to send notifications.
-Cloud Deployment - It can be deployed over any server and can also be used as a cloud based hosted web application.
+* Collaboration - Add as many collaborators as you want from your team and work together on a project.
+* PDF Reports - Generate project status reports in PDF format.
+* Integration - RESTFiddle platform exposes APIs for everything it has.
+* History - Unlimited history/activity log.
+* Scheduler - Run API projects on predefined time intervals.
+* SendGrid - SendGrid integration to send notifications.
+* Cloud Deployment - It can be deployed over any server and can also be used as a cloud based hosted web application.
