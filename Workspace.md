@@ -5,6 +5,7 @@ A workspace is a collection of projects. Users can have private or shared worksp
 ### Create Workspace
 
 Click on the button in the header section, a list of menus appears below it. Select **New Workspace**.
+
 ![New Workspace Option](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/create_workspace_option.png)
 
 A modal panel with name and description field appears on the screen. Enter the fields and save changes to create a new workspace. 
