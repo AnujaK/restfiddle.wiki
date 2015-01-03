@@ -6,8 +6,6 @@
 
 [Request Tree](https://github.com/ranjan-rk/restfiddle/wiki/Request-Tree)
 
-[New Request](https://github.com/ranjan-rk/restfiddle/wiki/New-Request)
-
 [Activity Log](https://github.com/ranjan-rk/restfiddle/wiki/Activity-Log)
 
 [Collaboration](https://github.com/ranjan-rk/restfiddle/wiki/Collaboration)
