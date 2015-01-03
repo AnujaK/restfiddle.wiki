@@ -2,4 +2,4 @@ The middle column contains all the folders and requests within a project selecte
 
 ![Request Tree](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/request_tree.png)
 
-Folders are meant to keep your requests in an organized manner. **New Folder** button above the request tree creates a folder under selected node or at the root. Similarly **New Request** is meant for creating a request. More about New Request. 
+Folders are meant to keep your requests in an organized manner. **New Folder** button above the request tree creates a folder under selected node or at the root. Similarly **New Request** is meant for creating a request. More about New Request is [here](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request#new-request). 
