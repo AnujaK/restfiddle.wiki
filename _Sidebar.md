@@ -26,4 +26,6 @@
 
 [User Profile](https://github.com/ranjan-rk/restfiddle/wiki/User-Profile)
 
+[WebSocket](https://github.com/ranjan-rk/restfiddle/wiki/WebSocket)
+
 [Swagger](https://github.com/ranjan-rk/restfiddle/wiki/Swagger)
