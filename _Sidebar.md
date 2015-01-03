@@ -8,13 +8,13 @@
 
 [Activity Log](https://github.com/ranjan-rk/restfiddle/wiki/Activity-Log)
 
+[Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request)
+
 [Collaboration](https://github.com/ranjan-rk/restfiddle/wiki/Collaboration)
 
 [Starred](https://github.com/ranjan-rk/restfiddle/wiki/Starred)
 
 [Tagging](https://github.com/ranjan-rk/restfiddle/wiki/Tagging)
-
-[Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder)
 
 [Request Header](https://github.com/ranjan-rk/restfiddle/wiki/Request-Header)
 
