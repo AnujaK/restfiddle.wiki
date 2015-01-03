@@ -14,16 +14,16 @@
 
 [Activity Log](https://github.com/ranjan-rk/restfiddle/wiki/Activity-Log)
 
-[Collaboration](https://github.com/ranjan-rk/restfiddle/wiki/Collaboration)
-
 [Starred](https://github.com/ranjan-rk/restfiddle/wiki/Starred)
 
 [Tagging](https://github.com/ranjan-rk/restfiddle/wiki/Tagging)
 
-[User Profile](https://github.com/ranjan-rk/restfiddle/wiki/User-Profile)
+[Collaboration](https://github.com/ranjan-rk/restfiddle/wiki/Collaboration)
 
 [Project Runner](https://github.com/ranjan-rk/restfiddle/wiki/Project-Runner)
 
 [PDF Report](https://github.com/ranjan-rk/restfiddle/wiki/PDF-Report)
+
+[User Profile](https://github.com/ranjan-rk/restfiddle/wiki/User-Profile)
 
 [Swagger](https://github.com/ranjan-rk/restfiddle/wiki/Swagger)
