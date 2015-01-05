@@ -1,6 +1,5 @@
 ### New Request
 
-
 Click on **New Request** in the request tree column of RESTFiddle. 
 
 ![New Request Option](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/new_request_option.png)
@@ -9,7 +8,7 @@ Enter the request name, description and save to create a new request. The reques
 
 ![New Request](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/new_request.png)
 
-You can now start building this new request in the [Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request#request-builder) section of RESTFiddle.
+You can now start building this new request in the [Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/New-Request-&-Request-Builder#request-builder) section of RESTFiddle.
 
 ### Request Builder
 
