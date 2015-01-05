@@ -12,6 +12,14 @@ You can see a modal with project name and description fields to create the new p
 
 ![Create Project](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/create_project_modal.png)
 
+###Request Tree
+
+The middle column contains all the folders and requests within a project selected from the left navigation. This tree has no limitation on number of child folders/requests. A request or folder can exist as a node at any level down the tree.
+
+![Request Tree](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/request_tree.png)
+
+Folders are meant to keep your requests in an organized manner. **New Folder** button above the request tree creates a folder under selected node or at the root. Similarly **New Request** is meant for creating a request. More about New Request is [here](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request#new-request). 
+
 ### Project APIs
 
 **Getting projects within a workspace**
