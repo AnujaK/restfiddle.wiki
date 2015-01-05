@@ -6,7 +6,7 @@
 
 [Request Tree](https://github.com/ranjan-rk/restfiddle/wiki/Request-Tree)
 
-[Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request)
+[New Request & Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request)
 
 [Request Header](https://github.com/ranjan-rk/restfiddle/wiki/Request-Header)
 
