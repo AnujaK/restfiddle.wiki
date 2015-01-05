@@ -4,7 +4,7 @@
 
 [Project & Request Tree](https://github.com/ranjan-rk/restfiddle/wiki/Project)
 
-[New Request & Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/New-Request-&-Request-Builder)
+[Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder)
 
 [Request Header](https://github.com/ranjan-rk/restfiddle/wiki/Request-Header)
 
