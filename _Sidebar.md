@@ -2,11 +2,9 @@
 
 [Workspace](https://github.com/ranjan-rk/restfiddle/wiki/Workspace)
 
-[Project](https://github.com/ranjan-rk/restfiddle/wiki/Project)
+[Project & Request Tree](https://github.com/ranjan-rk/restfiddle/wiki/Project)
 
-[Request Tree](https://github.com/ranjan-rk/restfiddle/wiki/Request-Tree)
-
-[New Request & Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder-&-New-Request)
+[New Request & Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/New-Request-&-Request-Builder)
 
 [Request Header](https://github.com/ranjan-rk/restfiddle/wiki/Request-Header)
 
