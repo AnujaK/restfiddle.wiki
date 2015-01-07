@@ -22,6 +22,8 @@
 
 [PDF Report](https://github.com/ranjan-rk/restfiddle/wiki/PDF-Report)
 
+[API Builder](https://github.com/ranjan-rk/restfiddle/wiki/API-Builder)
+
 [User Profile](https://github.com/ranjan-rk/restfiddle/wiki/User-Profile)
 
 [WebSocket](https://github.com/ranjan-rk/restfiddle/wiki/WebSocket)
