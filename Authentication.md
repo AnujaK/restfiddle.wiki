@@ -9,12 +9,14 @@ There is yet another milestone achievement in RESTFiddle! We have successfully t
 1. Obtain OAuth 2 credentials from the Google Developers Console: Visit the Google Developers Console(https://developers.google.com) to obtain OAuth 2.0 credentials such as a client ID and client secret that are known to both Google and our application i.e. RESTFiddle. The set of values varies depending on the type of application. For example, a JavaScript application does not require a secret, but a web server application does.
 
 2. Select OAuth 2 from the 'Auth' dropdown of the request. Enter Authorization Endpoint as https://accounts.google.com/o/oauth2/auth, enter the generated client ID and scope as 'profile'. Scope controls the set of resources and operations that an access token permits. Click 'Get Access Token'. Authentication is asked for in a new window. After logging in, the user is asked whether they are willing to grant the permissions that your application is requesting. User consent is required else you will get error. Now you can see the Access Token returned by Google Authorization Server.
-<Screenshot>
+
+![OAuth Google](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/oauth2_google.png)
 
 3. RESTFiddle does the work of entering this token in HTTP authorization header. This token will be used in further API requests.
-<Screenshot>
+![OAuth Google Access Token](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/oauth2_google_header.png)
 
 4. Now enter the request URL and run it. You can see the data returned by the request in the response section:
-<Screenshots>
+![OAuth Google Access Token](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/oauth2_google_request.png)
+![OAuth Google Access Token](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/oauth2_google_response.png)
 
 Refer http://blog.restfiddle.com/2015/01/there-is-yet-another-milestone.html for more details.
