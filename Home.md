@@ -1,7 +1,7 @@
 ## RESTFiddle 
 [http://www.restfiddle.com/](http://www.restfiddle.com/)
 
-[![Build Status](https://travis-ci.org/ranjan-rk/restfiddle.svg?branch=master)](https://travis-ci.org/ranjan-rk/restfiddle)
+[![Build Status](https://travis-ci.org/AnujaK/restfiddle.svg?branch=master)](https://travis-ci.org/AnujaK/restfiddle)
 
 RESTFiddle is an Enterprise-grade API Management Platform for Teams. It helps you design, develop, test and release APIs. Some of the key features of this platform are:
 
@@ -23,4 +23,4 @@ RESTFiddle is an Enterprise-grade API Management Platform for Teams. It helps yo
 
 Here is a screenshot of home page:
 
-![](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/home_page.png)
+![](https://raw.githubusercontent.com/AnujaK/restfiddle/gh-pages/images/home_page.png)
