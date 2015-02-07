@@ -2,7 +2,7 @@
 
 [Workspace](https://github.com/ranjan-rk/restfiddle/wiki/Workspace)
 
-[Project & Request Tree](https://github.com/ranjan-rk/restfiddle/wiki/Project)
+[Project](https://github.com/ranjan-rk/restfiddle/wiki/Project)
 
 [Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder)
 
