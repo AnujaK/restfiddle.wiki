@@ -15,7 +15,7 @@ RESTFiddle is an Enterprise-grade API Management Platform for Teams. It helps yo
 * SendGrid - SendGrid integration to send notifications.
 * Cloud Deployment - It can be deployed over any server and can also be used as a cloud based hosted web application.
 * Private - Install it in your environment and own it completely. Work together with your team in your private network.
-* Database - Store everything in your database. MySQL, PostgreSQL, Oracle, MS SQL Server etc. supported.
+* Database - Store everything in your database.
 * Swagger - Access RESTFiddle API documentation using Swagger UI.
 * Tagging - Tags provide a useful way to group related requests together.
 * Open Source - Fork it and build the features of your choice.
