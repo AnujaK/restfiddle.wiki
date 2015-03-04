@@ -23,4 +23,6 @@ Star a request | Select a request from activity log or enter values for new requ
 View Starred requests | | Starred requests should be listed in 2nd column. They should be sorted as per their last modified date
 Tag a request | All the tags created in the current workspace should appear under 'tags' in request builder section with checkbox against each. Select the tag(s) to be assigned by selecting checkbox(es)|The selected tag(s) should appear below the request url in the request builder. Also, when the assigned tag is clicked from the 1st column, the request should be listed in 2nd column.
 View requests tagged as 'Important' | Click on the tag named 'Important'|
+View asserts of a saved request | Click on the saved request from second column | Request builder should show count on Asserts button. When clicked on it, a modal should show the saved asserts
+View assert outcome of previously run request | Select the request from the activity log | In request builder section, the response section should contain a tab named Asserts, showing successful outcome out of the total. Clicking on this tab should give details of asserts, its expected and actual outcome when run
 
