@@ -26,5 +26,11 @@ View requests tagged as 'Important' | Click on the tag named 'Important'|
 View asserts of a saved request | Click on the saved request from second column | Request builder should show count on Asserts button. When clicked on it, a modal should show the saved asserts
 View assert outcome of previously run request | Select the request from the activity log | In request builder section, the response section should contain a tab named Asserts, showing successful outcome out of the total. Clicking on this tab should give details of asserts, its expected and actual outcome when run
 Quick view of type of request | Click on the project and view its requests as tree in 2nd column | Each type of request is shown as a different colour badge against the request name.e.g.GET in blue and POST in green
+Save new websocket | |
+Create new entity | |
+Add fields in entity| |
+Remove entity fields | |
+Save new records in entity | |
+See all the entity records | |
 
 
