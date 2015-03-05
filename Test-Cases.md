@@ -21,8 +21,10 @@ View request from Activity Log | | Click on Activity Log in 1st column. Select a
 Run request from activity log | Click on Run button in 3rd column to run the request| The same request should show up again as the latest record in activity log (maintaining the previous one).
 Star a request | Select a request from activity log or enter values for new request. Click Star button from the top section of request builder |The Star button should change to Unstar/color-change.And this request should appear under the 'Starred' requests.
 View Starred requests | | Starred requests should be listed in 2nd column. They should be sorted as per their last modified date
-Tag a request | All the tags created in the current workspace should appear under 'tags' in request builder section with checkbox against each. Select the tag(s) to be assigned by selecting checkbox(es)|The selected tag(s) should appear below the request url in the request builder. Also, when the assigned tag is clicked from the 1st column, the request should be listed in 2nd column.
+Tag a request | All the tags created in the current workspace should appear under 'Tags' in request builder with checkbox against each. Select the tag(s) to be assigned by selecting checkbox(es)|The selected tag(s) should appear above the request url in the request builder. Also, when the assigned tag is clicked from the 1st column, the request should be listed in 2nd column.
 View requests tagged as 'Important' | Click on the tag named 'Important'|
 View asserts of a saved request | Click on the saved request from second column | Request builder should show count on Asserts button. When clicked on it, a modal should show the saved asserts
 View assert outcome of previously run request | Select the request from the activity log | In request builder section, the response section should contain a tab named Asserts, showing successful outcome out of the total. Clicking on this tab should give details of asserts, its expected and actual outcome when run
+Quick view of type of request | Click on the project and view its requests as tree in 2nd column | Each type of request is shown as a different colour badge against the request name.e.g.GET in blue and POST in green
+
 
