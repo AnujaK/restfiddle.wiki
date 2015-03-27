@@ -17,6 +17,8 @@ You can fetch all the data created by running the **Get List** service of the en
 ![Get Entity List](https://raw.githubusercontent.com/anujak/restfiddle/gh-pages/images/apiBuilder_entityList.png)
 
 **Query Params**
+
+**Filtering**
 Filtering can be done using query params. After the request URL, attach the following:
 ?query={"name": "Jake"}
 e.g. http://localhost:8080/api/550d1a0a70246295670529c9/entities/employee/list?query={"name": "Jake"}
@@ -25,6 +27,12 @@ The same can be achieved by clicking on Add Query Param button: Key is query and
 
 Example of AND condition:
 http://localhost:8080/api/550d1a0a70246295670529c9/entities/employee/list?query={"employeeid" : "9999" , "name": "Jake"}
-Added this feature in issue #185 
+Added this feature in issue #185.
 
 Refer http://docs.mongodb.org/manual/tutorial/query-documents/ for more details/filtering conditions.
+
+**Sorting**
+Add "sort={name:1}" after URL to sort. 1 for ascending and -1 for descending result.
+Added this feature in issue #184.
+
+Refer http://docs.mongodb.org/manual/reference/method/cursor.sort for more details.
