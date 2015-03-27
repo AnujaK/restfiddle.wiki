@@ -36,3 +36,7 @@ Add "sort={name:1}" after URL to sort. 1 for ascending and -1 for descending res
 Added this feature in issue #184.
 
 Refer http://docs.mongodb.org/manual/reference/method/cursor.sort for more details.
+
+**Paginated Result**
+Add "?page=1&limit=3" after URL to sort. Limit is number of reults on a page.
+Added this feature in issue #183.
