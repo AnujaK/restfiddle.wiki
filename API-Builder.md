@@ -15,3 +15,13 @@ Click on the **Create** service to add new data of the entity.
 You can fetch all the data created by running the **Get List** service of the entity.
 
 ![Get Entity List](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/apiBuilder_entityList.png)
+
+**Query Params**
+Filtering can be done using query params. After the request URL, attach the following:
+?query={"name": "Jake"}
+e.g. http://localhost:8080/api/550d1a0a70246295670529c9/entities/employee/list?query={"name": "Jake"}
+
+The same can be achieved by clicking on Add Query Param button: Key is query and value is {"name": "Jake"}.
+
+Example of AND condition:
+http://localhost:8080/api/550d1a0a70246295670529c9/entities/employee/list?query={"employeeid" : "9999" , "name": "Jake"}
