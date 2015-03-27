@@ -14,7 +14,7 @@ Click on the **Create** service to add new data of the entity.
 
 You can fetch all the data created by running the **Get List** service of the entity.
 
-![Get Entity List](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/apiBuilder_entityList.png)
+![Get Entity List](https://raw.githubusercontent.com/anujak/restfiddle/gh-pages/images/apiBuilder_entityList.png)
 
 **Query Params**
 Filtering can be done using query params. After the request URL, attach the following:
@@ -25,3 +25,6 @@ The same can be achieved by clicking on Add Query Param button: Key is query and
 
 Example of AND condition:
 http://localhost:8080/api/550d1a0a70246295670529c9/entities/employee/list?query={"employeeid" : "9999" , "name": "Jake"}
+Added this feature in issue #185 
+
+Refer http://docs.mongodb.org/manual/tutorial/query-documents/ for more details/filtering conditions.
