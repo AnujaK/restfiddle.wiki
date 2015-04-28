@@ -21,18 +21,22 @@ When you click on any project in left navigation, all the folders and requests w
 Folders are meant to keep your requests in an organized manner. **New Folder** button above the request tree creates a folder under selected node or at the root. Similarly **New Request** is meant for creating a request. More about New Request is [here](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder). 
 
 ###Node Menus
+
 Hover mouse over any of the nodes in the request tree, a down arrow appears. Clicking on the arrow will display the actions associated with the node i.e. Edit, Delete, Copy Node.
 ![Node Menus](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/onclickmenu_Nodes.png)
 
 **Edit Node**
+
 Edit node for a request allows editing its name and description.
 ![Edit Menu](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/editMenu_Nodes.png)
 
 **Delete Node**
+
 This option asks for confirming deletion of node. 
 ![Delete Menu](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/deleteMenu_Nodes.png)
 
 **Copy Node**
+
 Copy Node copies a request and the checked attributes to a new request. Default name of node is Copy of RequestNodeName, which can be changed.
 ![Copy Menu](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/copyMenu_Nodes.png)
 
