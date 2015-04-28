@@ -22,13 +22,16 @@ Folders are meant to keep your requests in an organized manner. **New Folder** b
 
 ###Node Menus
 Hover mouse over any of the nodes in the request tree, a down arrow appears. Clicking on the arrow will display the actions associated with the node i.e. Edit, Delete, Copy Node.
+![Node Menus](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/onclickmenu_Nodes.png)
 
 **Edit Node**
+![Edit Menu](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/editMenu_Nodes.png)
 
 **Delete Node**
+![Delete Menu](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/deleteMenu_Nodes.png)
 
 **Copy Node**
-
+![Copy Menu](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/copyMenu_Nodes.png)
 
 ### Project APIs
 
