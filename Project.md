@@ -20,6 +20,16 @@ When you click on any project in left navigation, all the folders and requests w
 
 Folders are meant to keep your requests in an organized manner. **New Folder** button above the request tree creates a folder under selected node or at the root. Similarly **New Request** is meant for creating a request. More about New Request is [here](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder). 
 
+###Node Menus
+Hover mouse over any of the nodes in the request tree, a down arrow appears. Clicking on the arrow will display the actions associated with the node i.e. Edit, Delete, Copy Node.
+
+**Edit Node**
+
+**Delete Node**
+
+**Copy Node**
+
+
 ### Project APIs
 
 **Getting projects within a workspace**
