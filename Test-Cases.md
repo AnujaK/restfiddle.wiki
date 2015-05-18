@@ -39,5 +39,7 @@ Create duplicate environment name|Enter env name that is existing|Validation mes
 Delete an environment | |Environment selectbox is updated.
 Use EL in request URL | | The variable in EL should be resolved to its actual value entered in the selected environment when it is run.
 Add query params to a request|Enter the key value pairs using Add Query Param button|The params should get appended to the request url. url?key1=value1&key2=value2
-
+Clear Body | |Request body becomes blank on UI(not saved in DB till Save clicked).
+Clear Header| |Request Headers removed.
+Clear Auth| |Basic or Digest auth cleared.
 
