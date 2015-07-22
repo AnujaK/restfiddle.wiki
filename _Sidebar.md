@@ -6,6 +6,8 @@
 
 [Request Builder](https://github.com/ranjan-rk/restfiddle/wiki/Request-Builder)
 
+[Asserts](https://github.com/AnujaK/restfiddle/wiki/Asserts)
+
 [Request Header](https://github.com/ranjan-rk/restfiddle/wiki/Request-Header)
 
 [Authentication](https://github.com/ranjan-rk/restfiddle/wiki/Authentication)
