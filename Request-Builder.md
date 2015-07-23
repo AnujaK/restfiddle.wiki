@@ -12,7 +12,7 @@ You can now start building this new request in the [Request Builder](https://git
 
 ### Request Builder
 
-Now you can easily craft any request, no matter how complicated it is. Request builder is the rightmost section of RESTFiddle. Enter the fields required to run a particular request, select its type and run it. The response gets populated in the bottom part of the request builder. Response is displayed in two tabs- body and header.
+Now you can easily craft any request, no matter how complicated it is. Request builder is the rightmost section of RESTFiddle. Enter the fields required to run a particular request, select its type and run it. The response gets populated in the bottom part of the request builder. Response is displayed in three tabs- body, header and asserts.
 
 ![Request Builder](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/request_builder.png)
 
