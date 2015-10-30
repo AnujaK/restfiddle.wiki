@@ -1,4 +1,16 @@
-RESTFiddle supports authentication in request. Select from the type of authentication listed under **Auth** section of request. 
+RESTFiddle supports authentication in APIs- APIs to access and operate on entities as well as external APIs.
+
+### Operations on Entities
+In order to use the CRUD REST API of entities, you will first need to obtain an authentication token, which will need to be passed in for each request using the header.
+
+Create Predefined Entity User. Create user and run Login User API. In response, authToken will be returned. This authToken will be used for further requests.
+ ![Login User to get authToken](https://raw.githubusercontent.com/anujak/restfiddle/gh-pages/images/login_user.png)
+
+Copy this token and add it to header to request that you want to run. Pass key as authToken and this copied value as its value.
+ ![Authenticate using authToken](https://raw.githubusercontent.com/anujak/restfiddle/gh-pages/images/pass_authToken.png)
+
+###External APIs
+Select from the type of authentication listed under **Auth** section of request. 
 
 ![Authentication](https://raw.githubusercontent.com/ranjan-rk/restfiddle/gh-pages/images/authentication_option.png)
 
